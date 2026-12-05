@@ -1,7 +1,11 @@
 AI Automation Render Latest News
 An AI-powered automation system that collects the latest news from multiple sources, filters and categorizes the content, generates concise summaries, and renders the results in a clean, easy-to-consume format.
 
-<img width="1672" height="941" alt="fd22f9dd-438b-41b9-bda4-7ab475e769e6" src="https://github.com/user-attachments/assets/fe28bf8b-1c09-4f70-a344-904bee0dfbee" />
+
+
+https://github.com/user-attachments/assets/dbae962a-371e-4337-ac1d-a501909c9586
+
+
 
 
 This project is designed for teams or individuals who want to stay updated with real-time news without manually browsing multiple websites. It can be adapted for dashboards, web apps, email digests, Telegram updates, or other delivery channels.
@@ -20,6 +24,11 @@ Key Features
 - Clean rendering of structured news output
 - Alerts and update notifications
 - Scalable workflow that can support more sources and destinations
+<img width="1672" height="941" alt="fd22f9dd-438b-41b9-bda4-7ab475e769e6" src="https://github.com/user-attachments/assets/fe28bf8b-1c09-4f70-a344-904bee0dfbee" />
+
+https://github.com/user-attachments/assets/06655cec-64ed-4f2b-9be6-5703baa53a6d
+
+
 Example Workflow
 - Trigger → run on schedule or webhook
 - Collect News → fetch data from RSS feeds, APIs, or websites
